@@ -25,3 +25,4 @@ complex in others for the available computing power to deliver on the promises.
 •	AI winters: twice, AI hype (first for symbolic AI, then for expert systems)
     ran ahead of what methods, data, and computing power could really do, so
     funding and enthusiasm crashed when results didn’t match promises.
+s
